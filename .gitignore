@@ -9,6 +9,7 @@ _html-standalone/
 .env
 ftp-config.json
 wp-config.php
+docs/서버_접속정보.private.md
 
 # =============================================
 # Node.js
