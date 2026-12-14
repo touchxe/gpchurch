@@ -30,7 +30,7 @@ $theme_uri = get_template_directory_uri();
 </div>
 
 <!-- Hero Section - Split Layout -->
-<section class="hero-section">
+<section class="hero-section gpc-english-class-before">
     <!-- Decorative Background Circles -->
     <div class="hero-bg-circles">
         <div class="bg-circle bg-circle-1"></div>
@@ -161,6 +161,23 @@ $theme_uri = get_template_directory_uri();
     </div>
 </section>
 
+<section class="gpc-english-class" aria-labelledby="gpc-english-class-title">
+    <div class="container">
+        <div class="gpc-english-class__inner">
+            <div>
+                <p class="gpc-english-class__label">수강생 모집</p>
+                <p class="gpc-english-class__lead">영어선교사 JOY와 함께하는</p>
+                <h2 id="gpc-english-class-title">무료 영어회화교실</h2>
+                <p class="gpc-english-class__schedule">초등 3학년부터 성인·시니어까지 · 월~목 주 4회 · 오전반·오후반 · 가평교회</p>
+                <p class="gpc-english-class__fee">수강료 무료 · 교재 및 특별활동 비용은 본인 부담</p>
+            </div>
+            <a class="gpc-english-class__button" href="https://docs.google.com/forms/d/e/1FAIpQLSdG3NcsqM01XreIRuAreNjJi30pAzBkMslN3WgiDDPG6Sy2yw/viewform">
+                온라인 수강 신청
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+        </div>
+    </div>
+</section>
 
 <!-- Quick Menu Section -->
 <section class="quick-menu-section">
